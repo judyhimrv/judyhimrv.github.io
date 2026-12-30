@@ -8,10 +8,9 @@ main-image: "/uploads/imrvlogo.jpg"
 event-start-date: 2027-01-04 16:30:00 -05:00
 event-end-date: 2027-01-04 18:00:00 -05:00
 Location: "Waitsfield United Church\n\n"
-RSVP-link: https://www.mobilize.us/indivisiblemadrivervalley/event/1085141/?emci=8f86f9c3-ad03-f211-98e5-00224825e44a&emdi=cb39f233-4004-f211-98e5-00224825e44a&ceid=2500793
 ---
 
-### First meeting of 2027!
+### First meeting of 2027!  [Sign up here](https://www.mobilize.us/indivisiblemadrivervalley/event/1085141/?emci=8f86f9c3-ad03-f211-98e5-00224825e44a&emdi=cb39f233-4004-f211-98e5-00224825e44a&ceid=2500793).
 
 Regular monthly meetings are held the first Monday of every month, at 4:30 pm, Village Meeting House in the Waitsfield United Church.  
 
