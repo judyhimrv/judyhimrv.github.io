@@ -27,3 +27,7 @@ Winning big in 2028 is necessary to deliver transformative change in 2029 in Con
 **5. Solidarity**
 
 Remaining ready for rapid response and defending immigrant communities
+
+### Watch the full Launch party HERE!
+
+<iframe width="967" height="484" src="https://www.youtube.com/embed/R7ZPCxpxxdI" title="2027 Indivisible Guide Launch" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
